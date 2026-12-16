@@ -1,0 +1,6 @@
+/* Global stylesheet entry — imported once from main.jsx */
+@import "./tokens.css";
+@import "./base.css";
+@import "./components.css";
+@import "./layout.css";
+@import "./pages.css";

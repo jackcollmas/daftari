@@ -1,0 +1,142 @@
+/* ============================================================================
+   Daftari — Design tokens
+   The single source of truth for colour, type, space and motion.
+   Components must consume these variables, never raw values.
+   ============================================================================ */
+
+:root {
+  /* ---------- Typography ---------- */
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI",
+    Roboto, Helvetica, Arial, sans-serif;
+  --font-display: "Fraunces", "Iowan Old Style", Georgia, "Times New Roman",
+    serif;
+  --font-mono: ui-monospace, "SF Mono", "Cascadia Code", "Roboto Mono", Menlo,
+    monospace;
+
+  --text-2xs: 0.6875rem; /* 11px */
+  --text-xs: 0.75rem; /* 12px */
+  --text-sm: 0.8125rem; /* 13px */
+  --text-base: 0.9375rem; /* 15px */
+  --text-md: 1rem; /* 16px */
+  --text-lg: 1.125rem; /* 18px */
+  --text-xl: 1.375rem; /* 22px */
+  --text-2xl: 1.75rem; /* 28px */
+  --text-3xl: 2.25rem; /* 36px */
+  --text-4xl: 3rem; /* 48px */
+  --text-5xl: 3.75rem; /* 60px */
+
+  --leading-tight: 1.12;
+  --leading-snug: 1.3;
+  --leading-normal: 1.55;
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  --tracking-tight: -0.02em;
+  --tracking-normal: 0;
+  --tracking-wide: 0.02em;
+  --tracking-caps: 0.09em;
+
+  /* ---------- Surfaces ---------- */
+  --bg: #f7f5f0;
+  --bg-tint: #efece4;
+  --surface: #ffffff;
+  --surface-sunken: #faf8f3;
+  --surface-inset: #f2efe8;
+
+  /* ---------- Ink (text) ---------- */
+  --ink: #1b1a16;
+  --ink-secondary: #55514a;
+  --ink-muted: #868076;
+  --ink-faint: #a9a296;
+  --ink-inverse: #f7f5f0;
+
+  /* ---------- Lines ---------- */
+  --line: #e7e2d7;
+  --line-strong: #d8d1c3;
+
+  /* ---------- Brand (green) ---------- */
+  --brand: #1c6b58;
+  --brand-strong: #14513f;
+  --brand-bright: #2f8a72;
+  --brand-soft: #e2efe9;
+  --brand-softer: #eef6f2;
+  --brand-ink: #ffffff;
+
+  /* ---------- Accent (gold) ---------- */
+  --accent: #b7791f;
+  --accent-strong: #9a6515;
+  --accent-soft: #fbf1dd;
+  --accent-ink: #ffffff;
+
+  /* ---------- Status ---------- */
+  --success: #1c6b58;
+  --success-soft: #e2efe9;
+  --warning: #b7791f;
+  --warning-soft: #fbf1dd;
+  --danger: #b23b3b;
+  --danger-strong: #972f2f;
+  --danger-soft: #fbe9e9;
+  --info: #2a5d9e;
+  --info-soft: #e7eff9;
+
+  /* ---------- Shell (dark chrome) ---------- */
+  --shell-bg: #16150f;
+  --shell-bg-raised: #221f17;
+  --shell-line: #322e23;
+  --shell-ink: #f2efe7;
+  --shell-ink-muted: #a49d8e;
+  --shell-ink-faint: #6f6a5d;
+
+  /* ---------- Spacing (4px base) ---------- */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+
+  /* ---------- Radii ---------- */
+  --radius-xs: 6px;
+  --radius-sm: 9px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 22px;
+  --radius-pill: 999px;
+
+  /* ---------- Shadows ---------- */
+  --shadow-xs: 0 1px 2px rgba(27, 26, 22, 0.06);
+  --shadow-sm: 0 1px 2px rgba(27, 26, 22, 0.05),
+    0 2px 6px rgba(27, 26, 22, 0.05);
+  --shadow-md: 0 2px 4px rgba(27, 26, 22, 0.05),
+    0 10px 24px rgba(27, 26, 22, 0.07);
+  --shadow-lg: 0 8px 16px rgba(27, 26, 22, 0.07),
+    0 24px 48px rgba(27, 26, 22, 0.1);
+  --shadow-focus: 0 0 0 3px var(--brand-soft);
+  --shadow-focus-danger: 0 0 0 3px var(--danger-soft);
+
+  /* ---------- Layout ---------- */
+  --sidebar-w: 264px;
+  --topbar-h: 68px;
+  --container: 1180px;
+  --container-narrow: 760px;
+
+  /* ---------- Motion ---------- */
+  --ease: cubic-bezier(0.2, 0.7, 0.3, 1);
+  --dur-fast: 120ms;
+  --dur-base: 200ms;
+  --dur-slow: 320ms;
+
+  /* ---------- Z-index ---------- */
+  --z-toast: 60;
+  --z-overlay: 65;
+  --z-modal: 70;
+}
